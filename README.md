@@ -43,7 +43,7 @@ Install dependencies with:
 pip install tqdm
 ```
 
-Usage
+## Usage
 
 Save the script as organize_desktop.py
 
@@ -64,16 +64,6 @@ The script will:
 - Display a progress bar during the process
 
 - Skip any locked files (files currently in use)
-
-## Notes
-
-- The script only organizes files, not folders
-
-- Hidden files (starting with '.') are ignored
-
-- If the script fails to move a file, it displays an error message and continues
-
-- You can customize the categories by editing the file_categories dictionary in the script
 
 ## ⏰ Schedule Automatic Runs (Windows Task Scheduler)
 
@@ -110,6 +100,18 @@ No Bash Script is needed.
   - Start in: "C:\path\to\script\folder"
 
 * Click OK → Test by right-clicking the task → Run.
+
+## Notes
+
+- The script only organizes files, not folders
+
+- Hidden files (starting with '.') are ignored
+
+- If the script fails to move a file, it displays an error message and continues
+
+- You can customize the categories by editing the file_categories dictionary in the script
+
+
 
 ## Customization
 

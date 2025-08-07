@@ -1,5 +1,11 @@
 # Desktop Organizer Script
 
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
+![License](https://img.shields.io/badge/License-None-green)
+![Maintenance](https://img.shields.io/badge/Maintained-Yes-brightgreen)
+![OS](https://img.shields.io/badge/OS-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
+![Code Style](https://img.shields.io/badge/code%20style-PEP%208-blueviolet)
+
 A Python script to automatically organize files on your desktop by moving them into categorized folders.
 
 ## Features
@@ -65,9 +71,45 @@ The script will:
 
 - Hidden files (starting with '.') are ignored
 
-- If the script fails to move a file, it will display an error message and continue
+- If the script fails to move a file, it displays an error message and continues
 
 - You can customize the categories by editing the file_categories dictionary in the script
+
+## ⏰ Schedule Automatic Runs (Windows Task Scheduler)
+
+This script can be used to automatically sort out your desktop depending on your categories.
+
+No Bash Script is needed.
+
+### Instructions
+
+- Open Task Scheduler
+
+  - Press Win + R, type taskschd.msc, and hit Enter.
+
+* Create a New Task
+
+  - General Tab:
+
+  - Name: Desktop Cleaner
+
+  - Check: "Run whether user is logged on or not"
+
+* Set Trigger (e.g., Daily at 3 AM)
+
+  - Triggers Tab → New → Select Daily → Set time.
+
+* Set Action
+
+  - Actions Tab → New → Configure:
+
+  - Program/script: C:\Python39\python.exe (your Python path)
+
+  - Add arguments: "C:\path\to\organize_desktop.py" (script path)
+
+  - Start in: "C:\path\to\script\folder"
+
+* Click OK → Test by right-clicking the task → Run.
 
 ## Customization
 
